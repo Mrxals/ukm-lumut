@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran Mahasiswa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f6fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        form {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 350px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2b4d8a;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea,
+        button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        button {
+            background-color: #2b4d8a;
+            color: white;
+            margin-top: 15px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #1e3666;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="proses.php" method="POST">
+        <h2>Form Pendaftaran</h2>
+
+        <label>Nama Lengkap:</label>
+        <input type="text" name="nama" placeholder="Masukkan nama lengkap" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="contoh@email.com" required>
+
+        <label>No. Telepon:</label>
+        <input type="number" name="telepon" placeholder="08xxxxxxxxxx" required>
+
+        <label>Program Studi:</label>
+        <select name="prodi" required>
+            <option value="">-- Pilih Program Studi --</option>
+            <option value="Informatika">Informatika</option>
+            <option value="Sistem Informasi">Sistem Informasi</option>
+            <option value="Teknik Komputer">Teknik Komputer</option>
+        </select>
+
+        <label>Pesan / Komentar:</label>
+        <textarea name="pesan" rows="3" placeholder="Tulis pesan singkat..."></textarea>
+
+        <button type="submit">Kirim</button>
+    </form>
+</body>
+
+</html>

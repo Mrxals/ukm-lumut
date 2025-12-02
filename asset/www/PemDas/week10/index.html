@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>String Analyzer PHP</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .container { max-width: 800px; margin: auto; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+        label { display: block; margin-bottom: 8px; font-weight: bold; }
+        input[type="text"] { width: 90%; padding: 10px; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 4px; }
+        button { padding: 10px 15px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Analisis Kalimat dengan PHP</h2>
+        <form action="proses.php" method="post">
+            <label for="kalimat">Masukkan Kalimat:</label>
+            <input type="text" id="kalimat" name="kalimat" placeholder="Contoh: Saya sedang belajar PHP dan JavaScript" required>
+            <button type="submit">Proses</button>
+        </form>
+    </div>
+</body>
+</html> 
